@@ -1,0 +1,10 @@
+def gcd(a, b):
+    if b == 0:
+        return a
+    return gcd(b, a % b)
+
+n1 = int(input('Enter number 1: '))
+n2 = int(input('Enter number 2: '))
+
+answer = gcd(n1, n2)
+print(answer)
